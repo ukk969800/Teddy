@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Good Morning My Cutie 🦆🌸</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    color: #00ffcc;
+    font-family: "Courier New", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.code {
+    white-space: pre-line;
+    font-size: 18px;
+    max-width: 90%;
+    animation: typing 6s steps(60, end);
+}
+@keyframes typing {
+    from { width: 0; opacity: 0; }
+    to { width: 100%; opacity: 1; }
+}
+.duck {
+    display: none;
+    position: absolute;
+    bottom: 20%;
+    font-size: 120px;
+    animation: walk 4s forwards ease-in-out;
+}
+@keyframes walk {
+    from { transform: scale(0.2) translateY(200px); opacity: 0; }
+    to { transform: scale(1) translateY(0); opacity: 1; }
+}
+.message {
+    display: none;
+    position: absolute;
+    bottom: 10%;
+    font-size: 36px;
+    color: #ffb6c1;
+    animation: fadeIn 2s forwards;
+    text-align: center;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.5); }
+    to { opacity: 1; transform: scale(1); }
+}
+</style>
+</head>
+<body>
+
+<div class="code" id="code">
+> init feelings.js  
+> compiling emotions...  
+> loading smiles...  
+> injecting care & warmth...  
+> status: missing you ☕  
+> output: surprise loading...
+</div>
+
+<div class="duck" id="duck">🦆🌸</div>
+
+<div class="message" id="msg">
+GOOD MORNING<br>MY CUTIE 💖
+</div>
+
+<audio autoplay loop>
+<!-- Add your own romantic background music here -->
+</audio>
+
+<script>
+setTimeout(() => {
+    document.getElementById("code").style.display = "none";
+    document.getElementById("duck").style.display = "block";
+}, 6500);
+
+setTimeout(() => {
+    document.getElementById("msg").style.display = "block";
+}, 9500);
+</script>
+
+</body>
+</html>
